@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+ALU = 000, A =          4, B =          4, Cout =          4
+ALU = 001, A =          3, B =          4, Cout =          7
+ALU = 010, A =         12, B =          8, Cout =         20
+ALU = 111, A =         10, B =         12, Cout =          1
+ALU = 110, A =         15, B =         15, Cout =          0
+ALU = 010, A =          5, B =          7, Cout =         12
+ALU = 110, A =          9, B =          7, Cout =          2
+ALU = 001, A =          6, B =          5, Cout =          7
+$finish called at time : 80 ns : File "C:/Users/agkuy/.Xilinx/ALU/ALU.srcs/sim_1/new/alu_tb.v" Line 22
